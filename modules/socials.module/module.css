@@ -1,0 +1,46 @@
+.jf-socials-module {
+    display:flex;
+    gap:12px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+.jf-socials-follow,
+.jf-socials-share{
+    display:flex;
+    flex-wrap: wrap;
+    gap:8px;
+    align-items:center;
+}
+.jf-social-link,
+.jf-share-btn {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    border:0;
+    cursor:pointer;
+    text-decoration:none;
+    background: none;
+    padding: 0;
+    display: block;
+}
+.jf-social-text {
+    font-size:14px;
+}
+.jf-social-icon svg {
+    display: block;
+    width: 30px;
+    height: 30px;
+}
+
+.jf-social-custom_icon span {
+    display: block;
+}
+.jf-social-custom_icon svg {
+    padding: 4px;
+}
+
+.jf-social-link,
+.jf-share-btn,
+.jf-social-icon svg path {
+    transition: all 0.3s ease;
+}
